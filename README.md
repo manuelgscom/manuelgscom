@@ -32,6 +32,7 @@ A hands-on architect: I decide on measured data (latency, cost, quality) and kno
 
 | Years | Role |
 |---|---|
+| 2026&nbsp;–&nbsp;now | **Founder & lead architect**, [Dilmar](https://dilmar.app): AI voice English teacher for Spanish speakers |
 | 2025&nbsp;–&nbsp;now | **Founder & lead architect**, [FactuSight](https://factusight.com): local AI for invoice automation |
 | 2023&nbsp;–&nbsp;now | **Senior Software Engineering Consultant, AI**, contact-center & VoIP software company |
 | 2018&nbsp;–&nbsp;now | **Freelance software & AI consultant**: 30+ projects for 20+ clients |
@@ -65,6 +66,7 @@ All in GGUF on [huggingface.co/manuelgscom](https://huggingface.co/manuelgscom),
 ## What I build
 
 - **[FactuSight](https://factusight.com)** (founder): local AI that reads Spanish invoices. Own vision-language models (LoRA on Qwen3.5), a native C++20 inference engine on llama.cpp (CUDA, Vulkan, CPU with automatic fallback), per-field confidence, human review and an encrypted database. No data leaves the machine.
+- **[Dilmar](https://dilmar.app)** (founder): an AI English teacher you talk to. Real-time voice conversation with an open microphone: the student can interrupt and mix English and Spanish, and it answers in **≈1 s** thanks to an in-house C++ voice engine. 80 units from A1 to C1, placement test, spaced repetition, B1/B2/C1 Cambridge exam preparation and a dashboard for academies. Two editions: **100% local** (offline, nothing sent to third parties) or cloud.
 - **On-prem RAG assistant for technical support**: hybrid search (pgvector + full text, RRF fusion), BGE-M3 embeddings, Qwen3 reranker and Qwen3.5-9B answering with cited sources. A C++ daemon with embedded llama.cpp, **continuous batching**, admission control, SSE streaming and its own **MCP server**; personal data (PII) anonymized at ingestion.
 - **Local speech AI**: speech-to-speech, speech-to-text and text-to-speech models running on the client's own GPUs, plus VoIP/SIP integration (FreeSWITCH, Asterisk).
 - **Agents with tools** over CRM, ERP and email; chatbots and voicebots with handoff to a human; private document automation down to the ERP.
